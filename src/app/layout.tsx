@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: { default: "Shelter Group — Premium Homes in Navi Mumbai | Since 1999", template: "%s — Shelter Group" },
   description:
     "27+ years of delivering premium residences across Navi Mumbai. Shelter One (new launch, Taloja Phase 2) and Shelter Riverside (ready possession, Sector 14 Taloja).",
-  icons: { icon: "/images/shelter-mark.png" },
+  icons: { icon: "/images/shelter-mark.webp" },
 };
 
 export const viewport: Viewport = { themeColor: "#efede8" };

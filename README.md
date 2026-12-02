@@ -26,7 +26,7 @@ npm run build && npm start
 ## Where things live
 
 - **All content**: `src/lib/data.ts` (contact details, projects, amenities, connectivity, testimonials, FAQs).
-- **Images**: `public/images` (2400px), `public/images/md` (1100px), `public/images/sm` (480px); helper in `src/lib/images.ts`.
+- **Images**: `public/images` (2400px), `public/images/md` (1100px), `public/images/sm` (480px), all WebP; helper in `src/lib/images.ts`.
 - **Riverside brochure**: `public/docs/shelter-riverside-brochure.pdf`.
 - **Styles**: template styles in `src/app/site.css`; Shelter additions in `src/app/shelter.css`; colours in `src/app/globals.css`.
 

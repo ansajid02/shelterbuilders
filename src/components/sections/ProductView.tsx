@@ -411,7 +411,7 @@ export function Brochure({ p }: { p: Project }) {
             <strong className="ff-d">{p.name}</strong>
             <p>Registered & approved</p>
             <b className="ff-m">{p.rera}</b>
-            {p.slug === "shelter-one" && <img src="/images/rera-qr.png" alt="QR code to verify Shelter One on the MahaRERA portal" width={132} height={131} />}
+            {p.slug === "shelter-one" && <img src="/images/rera-qr.webp" alt="QR code to verify Shelter One on the MahaRERA portal" width={132} height={131} />}
             <a href="https://maharerait.mahaonline.gov.in" target="_blank" rel="noopener noreferrer">
               Verify on maharerait.mahaonline.gov.in
               <Arrow s={12} />
