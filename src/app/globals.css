@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "./site.css";
+@import "./shelter.css";
+
+:root {
+  --os-bone: #efede8;
+  --os-ink: #191816;
+  --os-brass: #a8762c;
+  --os-pine: #23201b;
+  --os-fog: #dad6cc;
+  --os-stone: #8b877d;
+  --os-cloud: #ffffff;
+  --os-night: #141311;
+  --os-d: var(--font-d), "Inter Tight", Inter, system-ui, -apple-system, Arial, sans-serif;
+  --os-b: var(--font-b), Inter, system-ui, -apple-system, Arial, sans-serif;
+  --os-m: var(--font-m), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --os-acc: color-mix(in srgb, var(--os-brass) 46%, var(--os-ink));
+  --os-acc-lg: color-mix(in srgb, var(--os-brass) 64%, var(--os-ink));
+  --os-mut: color-mix(in srgb, var(--os-stone) 55%, var(--os-ink));
+}
+
+html {
+  background: var(--os-bone);
+  color: var(--os-ink);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--os-bone);
+  color: var(--os-ink);
+  font-family: var(--os-b);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+main {
+  position: relative;
+  z-index: 1;
+  background: var(--os-bone);
+}
+a {
+  color: inherit;
+}
+img {
+  max-width: none;
+}
+::selection {
+  background: var(--os-brass);
+  color: var(--os-cloud);
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Font roles (the reference applies these inline per element) */
+.ff-d,
+:where(.os) :where(h1, h2, h3, strong, blockquote, b),
+.osft-mark,
+.fpt-n {
+  font-family: var(--os-d);
+  font-weight: 500;
+}
+.ff-m,
+.os-eb,
+.oshd-roll,
+.osft-bar,
+.osh-rn,
+.osh-rp,
+.osh-tprice,
+.osy-ini,
+.frm-n,
+.fsh-row b ~ span,
+.oshp-res em,
+.oshp-items em {
+  font-family: var(--os-m);
+  font-weight: 400;
+}
+.ff-b {
+  font-family: var(--os-b);
+}
+
+/* Logo */
+.os-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32em;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+.os-logo .os-mark {
+  width: 0.92em;
+  height: 0.92em;
+  flex: none;
+  translate: 0 -0.04em;
+}
+
+/* Page transition colours */
+.fpt {
+  --door: var(--os-ink);
+  --fg: var(--os-bone);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fpt {
+    display: none;
+  }
+}
+
+/* Header icons inherit the display face for the bag pill */
+.oshd-bag {
+  font-family: var(--os-b);
+}
+
+/* Hero geometry needs an explicit stage size even before JS */
+.osh-stage img {
+  pointer-events: none;
+}
+
+.os-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--os-brass);
+}
